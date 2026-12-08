@@ -8,4 +8,9 @@ def index():
     return render_template("index.html")
 
 
+@app.get("/style.css")
+def style():
+    return send_from_directory(app.root_path, "style.css", mimetype="text/css")
+
+
 
